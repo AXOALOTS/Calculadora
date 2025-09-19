@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="icon/Calc.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>
+            <img class="img-01" src="img/calculator.png" alt="">
+            CALCULADORA .JS
+        </h1>
+        <p>4 OPERAÇÕES DA MATEMÁTICA</p>
+        <Img class="img-02" src="img/4-Operações.png"></Img>
+    </header>
+
+    <hr>
+    <main>
+        <section>
+            <div class="sinais">
+                <!-- Adição -->
+                <h2>Adição</h2>
+                <br>
+                <input type="text" id="vrValor1">
+                <label>+</label>
+                <input type="text" id="vrValor2">
+                <button onclick="soma()">=</button>
+                <input type="text" id="vrValor3">
+            </div>
+
+            <div class="sinais">   
+                <!-- Menos -->
+                
+                <h2>Subtração</h2>
+                <br>
+                <input type="text" id="menoValor1">
+                <label>-</label>
+                <input type="text" id="menoValor2">
+                <button onclick="menos()">=</button>
+                <input type="text" id="menoValor3">
+            </div>
+
+            <div class="sinais">
+                <!-- Multiplicação -->
+                
+                <h2>Multiplicação</h2>
+                <br>
+                <input type="text" id="mulValor1">
+                <label>*</label>
+                <input type="text" id="mulValor2">
+                <button onclick="multiplicacao()">=</button>
+                <input type="text" id="mulValor3">
+            </div>
+
+            <div class="sinais">
+                <!-- Divisão -->
+                
+                <h2>Divisão</h2>
+                <br>
+                <input type="text" id="divValor1">
+                <label>/</label>
+                <input type="text" id="divValor2">
+                <button onclick="divisao()">=</button>
+                <input type="text" id="divValor3">
+            </div>
+        </section>
+        
+    </main>
+
+
+    <script src="js/script .js"></script>
+</body>
+</html>
